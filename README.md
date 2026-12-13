@@ -63,9 +63,12 @@ column.
 
 ## Read this before you use the numbers
 
-**These are clear-wood test averages, not design values.** They come from
-small, straight-grained, defect-free specimens. Real lumber has knots,
-slope of grain, checks and a grade. Structural design uses the allowable
+**These are clear-wood values, not design values.** Table 5-3b's are
+averages of Forest Products Laboratory tests on small, straight-grained,
+defect-free specimens. Table 5-4b's 12% values are adjusted from green
+tests by ASTM D 2555 ratios, and Table 5-5b's were taken from world
+literature, not FPL tests. Real lumber has knots, slope of grain, checks
+and a grade. Structural design uses the allowable
 values in the AWC National Design Specification, which are derived from
 data like this but are not this data, and which this package does not and
 cannot contain.
@@ -108,10 +111,11 @@ Laboratory is not this package's job.
 `oak-white-bur`, `douglas-fir-interior-west`, `hickory-true-mockernut` —
 opaque slugs, minted once from the Handbook's row labels.
 
-**Never parse one. Never re-derive one. Look it up.** The binomial is a
-data field (`scientific_name`), not the key, because taxonomy revises
-binomials and because the Handbook's four Douglas-fir rows are one binomial
-with four sets of measured values. `docs/identifiers.md` has the full
+**Never parse one. Never re-derive one. Look it up.** The scientific
+name is a data field (`scientific_name`), not the key. Taxonomy revises
+names; 28 of Table 5-5b's rows print only a genus (`Cariniana spp.`),
+no binomial; and the Handbook's four Douglas-fir rows are one
+binomial with four sets of values. `docs/identifiers.md` has the
 argument and the rules for what happens when a row is renamed or split.
 
 Canadian rows are prefixed `ca-`, because Tables 5-3b and 5-4b both print

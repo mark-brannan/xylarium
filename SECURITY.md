@@ -39,6 +39,6 @@ realistic attack surface is the supply chain and the data itself:
 - **The Wood Handbook's own numbers.** If FPL-GTR-282 prints a value you
   believe is wrong, that is a matter for the Forest Products Laboratory.
   This package transcribes the table; it does not correct it.
-- **Fitness for structural design.** These are clear-wood test averages,
+- **Fitness for structural design.** These are clear-wood values,
   not design values. Using them where a design value is required is a
   misuse of the data, not a vulnerability. See `README.md`.
