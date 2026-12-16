@@ -13,6 +13,12 @@ name: Claude PR Review
 on:
   pull_request:
     types: [opened, synchronize, ready_for_review]
+  # A new review thread or review starts only the shared workflow's fixer,
+  # which works the finding in minutes; the shared workflow says whose it takes.
+  pull_request_review_comment:
+    types: [created]
+  pull_request_review:
+    types: [submitted]
 
 # The called workflow asks for exactly these; a caller may grant no less.
 permissions:
@@ -23,7 +29,7 @@ permissions:
 
 jobs:
   review:
-    uses: mark-brannan/.github/.github/workflows/claude-review.yml@main
+    uses: mark-brannan/.github/.github/workflows/claude-review.yml@claude/fixer-any-source-test
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       # The fixer job commits the review's [easy] fixes as the agent App;
