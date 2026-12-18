@@ -51,6 +51,10 @@ holding the data file alone must be able to say where it came from.
 Adding a property key is a minor change; removing one is breaking. Adding a
 member to `group` or `origin` is minor; removing one is breaking.
 
+Those words rank the change for the reader; they never pick the version.
+Every release is a patch bump, whatever the commit type: `versioning:
+always-bump-patch` in `release-please-config.json`.
+
 ## Scope
 
 The Handbook and the NIST voluntary product standards are in scope. The AWC
