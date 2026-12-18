@@ -1,6 +1,6 @@
 {
   "name": "xylarium",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "Wood species mechanical properties from the USDA Forest Products Laboratory Wood Handbook (FPL-GTR-282) as language-neutral JSON, with a schema and cross-implementation fixtures",
   "license": "Apache-2.0",
   "author": "Mark Brannan",
